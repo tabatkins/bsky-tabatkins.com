@@ -61,3 +61,25 @@
     "atproto": "did:key:zQ3shmA4a8vwogygKVdS9huQThiaYauGaDhVMa1xGmRvr4xmB"
   }
 }
+{
+  "alsoKnownAs": [
+    "at://tabatkins.com"
+  ],
+  "prev": "bafyreid2lusougx7hpmxjplyqyz3dbgzu4kbsq5harzzm6774wunrugrnq",
+  "rotationKeys": [
+    "did:key:zQ3shhCGUqDKjStzuDxPkTxN6ujddP4RkEKJJouJGRRkaLGbg",
+    "did:key:zQ3shpKnbdPx3g3CmPf5cRVTPe1HtSwVn5ish3wSnDPQCbLJK"
+  ],
+  "services": {
+    "atproto_pds": {
+      "endpoint": "https://enoki.us-east.host.bsky.network",
+      "type": "AtprotoPersonalDataServer"
+    }
+  },
+  "sig": "e6lWM-HsuQt7QBWqgon18KTlAvXRH8aSmlON2oNgqrAa25B_QJWDc0eCk1VIXuEujSwwxxqYadZWY6ewwBSm2Q",
+  "type": "plc_operation",
+  "verificationMethods": {
+    "atproto": "did:key:zQ3shmA4a8vwogygKVdS9huQThiaYauGaDhVMa1xGmRvr4xmB",
+    "atproto_kem": "did:key:zDnaezPL32Gbgw445XPcgy8Xarc259Z9LqWLk2P4SAtYF87de"
+  }
+}
